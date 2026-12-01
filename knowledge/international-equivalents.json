@@ -1,0 +1,696 @@
+{
+  "schema_version": "1.0",
+  "id": "maria-franco-international-material-equivalents",
+  "title": "Maria Franco International Materials Equivalency Knowledge Base",
+  "purpose": "Support MarIA in recommending functional international alternatives to Brazilian materials used in Maria Franco glass and crystal painting courses while preserving the original Brazilian references.",
+  "source_policy": {
+    "preserve_brazilian_names": true,
+    "equivalents_are_not_identical": true,
+    "match_priority": [
+      "paint system compatibility",
+      "finish and opacity/transparency",
+      "intended use on glass",
+      "curing method",
+      "brush geometry",
+      "filament softness",
+      "working dimensions"
+    ],
+    "mandatory_advice": [
+      "Prefer one compatible paint family within the same project.",
+      "Follow the current curing instructions printed on the exact product purchased.",
+      "Test substitutes on recycled glass before the final piece.",
+      "Paint and brush equivalents are functional approximations and do not guarantee identical results."
+    ]
+  },
+  "regions": {
+    "US_CA": "United States / Canada",
+    "EUROPE": "Europe",
+    "AUSTRALIA": "Australia",
+    "CL_PE": "Chile / Peru",
+    "AR_UY": "Argentina / Uruguay",
+    "CO_MX": "Colombia / Mexico"
+  },
+  "brushes": [
+    {
+      "brazilian_reference": "Kit de 7 pincéis redondos Giotto Taklon série 500",
+      "technical_role": "Pétalas, pequenos preenchimentos, pinceladas esfumadas e detalhes controlados.",
+      "technical_match": "Soft Taklon/synthetic round; sharp point; assorted sizes",
+      "equivalents": {
+        "US_CA": "Princeton Select Artiste or Velvetouch rounds; Royal & Langnickel synthetic rounds",
+        "EUROPE": "Da Vinci Nova rounds; Daler-Rowney Graduate Synthetic rounds; Pébéo Iris rounds",
+        "AUSTRALIA": "Mont Marte Gallery synthetic rounds; Princeton Velvetouch; Jasart synthetic rounds",
+        "LATAM": {
+          "CL_PE": "Condor, Tigre, Giotto or Pébéo Iris soft synthetic rounds; Princeton Select or Royal & Langnickel when available.",
+          "AR_UY": "Condor, Tigre, Giotto or Pébéo Iris soft synthetic rounds; prioritize fine point and recovery.",
+          "CO_MX": "Condor, Tigre, Pébéo Iris or Royal & Langnickel soft synthetic rounds; Princeton Select when available."
+        }
+      },
+      "fallback_specification": "Choose soft synthetic rounds with a fine point; avoid stiff hog bristle."
+    },
+    {
+      "brazilian_reference": "Pincel Dagger Keramik 765 tamanhos 8 e 10",
+      "technical_role": "Folhas, pinceladas em vírgula e pétalas afiladas.",
+      "technical_match": "Soft synthetic dagger/striper; medium belly; long diagonal point",
+      "equivalents": {
+        "US_CA": "Princeton Select Dagger Striper; Royal & Langnickel Zen Dagger",
+        "EUROPE": "Da Vinci Nova Dagger/Slanted; Rosemary & Co synthetic dagger",
+        "AUSTRALIA": "Princeton Select Dagger Striper; Mont Marte or Jasart dagger/one-stroke",
+        "LATAM": {
+          "CL_PE": "Condor/Tigre or Pébéo soft synthetic dagger/sword; Princeton Select Dagger Striper if available.",
+          "AR_UY": "Condor/Tigre, Keramik or decorative-art soft synthetic dagger; also search espada or one stroke.",
+          "CO_MX": "Princeton Select Dagger Striper, Royal & Langnickel Zen Dagger, or Condor/Tigre equivalent."
+        }
+      },
+      "fallback_specification": "Match about 6–10 mm belly width and a long needle-like tip."
+    },
+    {
+      "brazilian_reference": "Pincel Chanfrado Condor 405-12 – OPCIONAL",
+      "technical_role": "Carga dupla, pétalas e sombreamento.",
+      "technical_match": "Soft synthetic angular shader, approximately 12 mm",
+      "equivalents": {
+        "US_CA": "Princeton Select Angular Shader 1/2 in; Royal & Langnickel angular shader",
+        "EUROPE": "Da Vinci Nova angle 12 mm; Daler-Rowney Graduate angle 1/2 in",
+        "AUSTRALIA": "Mont Marte Gallery angular 1/2 in; Jasart angular shader",
+        "LATAM": {
+          "CL_PE": "Condor 405 or 1/2 in soft synthetic angular from Condor, Tigre, Pébéo or Princeton Select.",
+          "AR_UY": "Condor 405, Tigre or equivalent soft 10–13 mm angular.",
+          "CO_MX": "Condor 405, Royal & Langnickel or Princeton Select 1/2 in angular."
+        }
+      },
+      "fallback_specification": "Use a soft 10–13 mm oblique flat brush with a crisp chisel edge."
+    },
+    {
+      "brazilian_reference": "Kit de 3 pincéis liner Condor linha 4005 tamanhos 0, 2/0 e 4/0",
+      "technical_role": "Caules, gavinhas, pistilos e linhas contínuas.",
+      "technical_match": "Long synthetic liner/rigger with needle point",
+      "equivalents": {
+        "US_CA": "Princeton Select Liner; Royal & Langnickel Zen or Majestic liners",
+        "EUROPE": "Da Vinci Nova Script Liner; Daler-Rowney Graduate Liner; Cotman Rigger",
+        "AUSTRALIA": "Mont Marte Gallery Liner; Princeton Select Liner; Jasart Taklon liner",
+        "LATAM": {
+          "CL_PE": "Condor 4005 or soft synthetic liners 0, 2/0 and 4/0; Pébéo Iris, Princeton Select or Royal & Langnickel alternatives.",
+          "AR_UY": "Condor 4005, Tigre or long-point synthetic liner/rigger.",
+          "CO_MX": "Condor 4005, Royal & Langnickel Zen/Majestic or Princeton Select Liner."
+        }
+      },
+      "fallback_specification": "Use size 0 for stems and 2/0–4/0 for very fine detail."
+    },
+    {
+      "brazilian_reference": "Pincel Filete Condor 422 tamanhos variados – OPCIONAL",
+      "technical_role": "Pétalas de bordas suaves e preenchimentos curvos.",
+      "technical_match": "Soft synthetic filbert; rounded flat tip",
+      "equivalents": {
+        "US_CA": "Princeton Select or Velvetouch filberts; Royal & Langnickel filberts",
+        "EUROPE": "Da Vinci Nova filberts; Daler-Rowney Graduate filberts; Pébéo Iris filberts",
+        "AUSTRALIA": "Mont Marte Gallery filberts; Princeton Velvetouch; Jasart filberts",
+        "LATAM": {
+          "CL_PE": "Condor 422 or soft synthetic filbert; Pébéo Iris or Princeton Select alternatives.",
+          "AR_UY": "Condor 422, Tigre or soft synthetic filbert/cat’s-tongue.",
+          "CO_MX": "Condor 422, Royal & Langnickel or Princeton Select filbert/cat’s-tongue."
+        }
+      },
+      "fallback_specification": "Choose the width required for the petal; tip should be symmetrical and rounded."
+    },
+    {
+      "brazilian_reference": "Pincel Pituá Keramik tamanho 0 (ou qualquer pincel grosso e velho, como pincel broxinha, de tamanho pequeno)",
+      "technical_role": "Batidas e efeitos de textura.",
+      "technical_match": "Small thick short-bristled stencil/stipple brush or worn brush",
+      "equivalents": {
+        "US_CA": "Small Royal & Langnickel or Loew-Cornell stencil/stipple brush; or old stiff round/flat",
+        "EUROPE": "Small stencil/stipple brush from craft supplier; or old stiff round/flat",
+        "AUSTRALIA": "Small stencil/stipple brush from craft supplier; or old stiff round/flat",
+        "LATAM": {
+          "CL_PE": "Condor/Tigre small pituá, stencil or stipple brush; or old firm 6–8 mm brush.",
+          "AR_UY": "Small stencil/stipple brush or old firm worn round/flat.",
+          "CO_MX": "Royal & Langnickel, Condor, Tigre or local small stencil/stipple brush."
+        }
+      },
+      "fallback_specification": "Use a small, short, firm-bristled brush about 6–8 mm; a worn brush is suitable."
+    },
+    {
+      "brazilian_reference": "Pincel Dagger Keramik 1/8 ou outro macio e pequeno",
+      "technical_role": "Folhas finas, pétalas afiladas e pinceladas delicadas.",
+      "technical_match": "Small soft synthetic dagger/striper; fine diagonal point",
+      "equivalents": {
+        "US_CA": "Princeton Select Dagger Striper 1/8 in; Royal & Langnickel Zen Dagger small",
+        "EUROPE": "Da Vinci Nova Dagger/Slanted small; Rosemary & Co synthetic dagger small",
+        "AUSTRALIA": "Princeton Select Dagger Striper 1/8 in; Mont Marte or Jasart small dagger/one-stroke",
+        "LATAM": {
+          "CL_PE": "Soft synthetic dagger about 1/8 in (3 mm), Condor/Tigre or Princeton Select.",
+          "AR_UY": "Small soft dagger/sword approx. 3 mm, Condor, Tigre, Keramik or local equivalent.",
+          "CO_MX": "Princeton Select 1/8 in, Royal & Langnickel Zen Dagger small, or Condor/Tigre equivalent."
+        }
+      },
+      "fallback_specification": "Choose a soft dagger about 3 mm wide with a long needle-like point."
+    },
+    {
+      "brazilian_reference": "Liner Condor 4220 (ou um bem fino macio)",
+      "technical_role": "Linhas finas, caules e pequenos detalhes.",
+      "technical_match": "Very fine soft synthetic liner",
+      "equivalents": {
+        "US_CA": "Princeton Select Liner; Royal & Langnickel Zen or Majestic liners",
+        "EUROPE": "Da Vinci Nova Script Liner; Daler-Rowney Graduate Liner; Cotman Rigger",
+        "AUSTRALIA": "Mont Marte Gallery Liner; Princeton Select Liner; Jasart Taklon liner",
+        "LATAM": {
+          "CL_PE": "Condor 4220 or very fine soft synthetic liner; Pébéo Iris, Princeton Select or Royal & Langnickel.",
+          "AR_UY": "Condor/Tigre or any very fine soft liner/rigger.",
+          "CO_MX": "Condor 4220, Princeton Select Liner or Royal & Langnickel Zen/Majestic."
+        }
+      },
+      "fallback_specification": "Choose a fine soft liner with a needle-like point."
+    },
+    {
+      "brazilian_reference": "Pincel chato macio Bee Unique – tamanhos variados (ou outros macios)",
+      "technical_role": "Preenchimentos, esfumados e pinceladas mais largas.",
+      "technical_match": "Soft synthetic flat brushes, assorted sizes",
+      "equivalents": {
+        "US_CA": "Princeton Select Artiste or Velvetouch flats; Royal & Langnickel synthetic flats",
+        "EUROPE": "Da Vinci Nova flats; Daler-Rowney Graduate Synthetic flats; Pébéo Iris flats",
+        "AUSTRALIA": "Mont Marte Gallery synthetic flats; Princeton Velvetouch; Jasart synthetic flats",
+        "LATAM": {
+          "CL_PE": "Condor, Tigre, Pébéo Iris or Princeton Select soft synthetic flats.",
+          "AR_UY": "Condor/Tigre or local soft synthetic flats with crisp edges.",
+          "CO_MX": "Condor, Tigre, Royal & Langnickel or Princeton Select soft synthetic flats."
+        }
+      },
+      "fallback_specification": "Choose soft synthetic flats with crisp even edges; avoid stiff bristle."
+    },
+    {
+      "brazilian_reference": "Pincel Tigre 266-4",
+      "technical_role": "Pincel especial da lista Natal Kids; corresponder à geometria mostrada na aula.",
+      "technical_match": "Match shape and size used in lesson",
+      "equivalents": {
+        "US_CA": "Check Condor/Tigre 266 series; otherwise match shape and width",
+        "EUROPE": "Check Condor/Tigre 266 series; otherwise match shape and width",
+        "AUSTRALIA": "Check Condor/Tigre 266 series; otherwise match shape and width",
+        "LATAM": {
+          "CL_PE": "Tigre 266 size 4 or a soft synthetic brush matching lesson geometry.",
+          "AR_UY": "Tigre 266-4 or exact geometry shown in lesson.",
+          "CO_MX": "Tigre 266-4 or Condor/Royal & Langnickel/Princeton equivalent geometry."
+        }
+      },
+      "fallback_specification": "Compare shape, width and bristle length shown in lesson."
+    },
+    {
+      "brazilian_reference": "Pincel ovalado ou língua de gato Keramik Ref. 340, tamanhos variados; no curso, tamanhos 12 e 14",
+      "technical_role": "Pétalas amplas, pressão controlada, esfumados e preenchimentos curvos.",
+      "technical_match": "Soft synthetic filbert/cat’s-tongue; rounded tip; medium-large",
+      "equivalents": {
+        "US_CA": "Princeton Select or Velvetouch filberts sizes 12/14; Royal & Langnickel synthetic filberts",
+        "EUROPE": "Da Vinci Nova filberts sizes 12/14; Daler-Rowney Graduate Synthetic; Pébéo Iris",
+        "AUSTRALIA": "Mont Marte Gallery synthetic filberts sizes 12/14; Princeton Velvetouch; Jasart",
+        "LATAM": {
+          "CL_PE": "Condor, Tigre or Pébéo Iris soft filbert/cat’s-tongue; Princeton Select/Royal & Langnickel if available.",
+          "AR_UY": "Condor, Tigre, Keramik or local soft filbert/cat’s-tongue; select by actual width.",
+          "CO_MX": "Condor, Tigre, Royal & Langnickel or Princeton Select filbert/cat’s-tongue."
+        }
+      },
+      "fallback_specification": "Match a soft symmetrical rounded tip about 10–15 mm wide; size numbers vary."
+    },
+    {
+      "brazilian_reference": "Pincel ovalado ou língua de gato Dom Delfim, em tamanhos variados – opção mais econômica",
+      "technical_role": "Alternativa econômica para pétalas e preenchimentos curvos.",
+      "technical_match": "Economy soft synthetic filbert/cat’s-tongue",
+      "equivalents": {
+        "US_CA": "Royal & Langnickel, Plaid or generic craft synthetic filberts",
+        "EUROPE": "Daler-Rowney Graduate, Pébéo Iris or store-brand synthetic filberts",
+        "AUSTRALIA": "Mont Marte or Jasart synthetic filberts",
+        "LATAM": {
+          "CL_PE": "Condor/Tigre school/craft line, Giotto, Pébéo Iris or generic soft filbert.",
+          "AR_UY": "Condor, Tigre or local economy synthetic filbert.",
+          "CO_MX": "Condor, Tigre, Royal & Langnickel economy line or local craft brand."
+        }
+      },
+      "fallback_specification": "Confirm soft springy filament and a clean rounded edge."
+    },
+    {
+      "brazilian_reference": "Pincel Dagger nº 8 da Silvia Dotti – OPCIONAL (Aula Bônus: folhas)",
+      "technical_role": "Folhas e pinceladas afiladas; opcional.",
+      "technical_match": "Soft synthetic dagger/striper; approx size 8",
+      "equivalents": {
+        "US_CA": "Princeton Select Dagger Striper size 8; comparable Royal & Langnickel dagger",
+        "EUROPE": "Da Vinci Nova Dagger/Slanted size 8; comparable Rosemary & Co synthetic dagger",
+        "AUSTRALIA": "Princeton Select size 8; Mont Marte or Jasart medium dagger/one-stroke",
+        "LATAM": {
+          "CL_PE": "Condor/Tigre medium dagger/sword; Princeton Select if available.",
+          "AR_UY": "Condor, Tigre, Keramik or local medium synthetic dagger; search espada/one stroke.",
+          "CO_MX": "Princeton Select, Royal & Langnickel Zen Dagger or medium Condor/Tigre equivalent."
+        }
+      },
+      "fallback_specification": "Prioritize a soft belly and long fine point; this brush is optional."
+    }
+  ],
+  "paints": [
+    {
+      "brazilian_reference": "Decorfix 150 – Branco Fosco",
+      "required_behavior": "Opaque/matte white",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel Wicker White; Pébéo Vitrea 160 frosted white only if translucency is acceptable",
+        "EUROPE": "Marabu opaque white labelled for glass; Pébéo Vitrea 160 Veil White/Cloud Frosted",
+        "AUSTRALIA": "FolkArt Enamel Wicker White; Pébéo Vitrea 160 Veil White/Cloud Frosted",
+        "LATAM": {
+          "CL_PE": "Opaque white glass/ceramic enamel such as FolkArt Enamel Wicker White, Marabu opaque white or local equivalent; Vitrea 160 veil white only if translucency is acceptable.",
+          "AR_UY": "Opaque white glass/ceramic enamel such as FolkArt Enamel Wicker White, Marabu opaque white or local equivalent; Vitrea 160 veil white only if translucency is acceptable.",
+          "CO_MX": "Opaque white glass/ceramic enamel such as FolkArt Enamel Wicker White, Marabu opaque white or local equivalent; Vitrea 160 veil white only if translucency is acceptable."
+        }
+      },
+      "technical_note": "Transparent white does not produce the same solid highlights."
+    },
+    {
+      "brazilian_reference": "Decorfix 150 – Laca Magenta",
+      "required_behavior": "Strong blue-red/magenta",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel magenta family; Pébéo Vitrea 160 Bengal Pink for transparency",
+        "EUROPE": "Marabu Glas raspberry/magenta family; Pébéo Vitrea 160 Bengal Pink",
+        "AUSTRALIA": "Pébéo Vitrea 160 Bengal Pink; FolkArt Enamel magenta family",
+        "LATAM": {
+          "CL_PE": "Opaque magenta/raspberry glass enamel; FolkArt Enamel magenta/berry; for transparency Pébéo Vitrea 160 Bengal Pink/Amaranth.",
+          "AR_UY": "Opaque magenta/raspberry glass enamel; FolkArt Enamel magenta/berry; for transparency Pébéo Vitrea 160 Bengal Pink/Amaranth.",
+          "CO_MX": "Opaque magenta/raspberry glass enamel; FolkArt Enamel magenta/berry; for transparency Pébéo Vitrea 160 Bengal Pink/Amaranth."
+        }
+      },
+      "technical_note": "Confirm opacity with a cured swatch."
+    },
+    {
+      "brazilian_reference": "Decorfix 150 – Laranja",
+      "required_behavior": "Warm saturated opaque orange",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel orange family; Pébéo Vitrea 160 Paprika for transparency",
+        "EUROPE": "Marabu Glas Orange; Pébéo Vitrea 160 Paprika",
+        "AUSTRALIA": "Pébéo Vitrea 160 Paprika; FolkArt Enamel orange family",
+        "LATAM": {
+          "CL_PE": "Warm opaque orange glass/ceramic enamel such as FolkArt Enamel; for transparency Pébéo Vitrea 160 Paprika.",
+          "AR_UY": "Warm opaque orange glass/ceramic enamel such as FolkArt Enamel; for transparency Pébéo Vitrea 160 Paprika.",
+          "CO_MX": "Warm opaque orange glass/ceramic enamel such as FolkArt Enamel; for transparency Pébéo Vitrea 160 Paprika."
+        }
+      },
+      "technical_note": "Verify colour after curing."
+    },
+    {
+      "brazilian_reference": "Decorfix 150 – Azul Petróleo",
+      "required_behavior": "Deep teal/petrol blue",
+      "equivalents": {
+        "US_CA": "Opaque enamel blue plus green; or Vitrea 160 Turquoise plus a little Ink Black",
+        "EUROPE": "Marabu Turquoise plus dark blue/black; or Vitrea 160 Turquoise plus Ink Black",
+        "AUSTRALIA": "Vitrea 160 Turquoise plus Ink Black; opaque turquoise darkened with navy/black",
+        "LATAM": {
+          "CL_PE": "Opaque dark teal/petrol enamel; if unavailable mix turquoise with navy and a minimal amount of black within one compatible range.",
+          "AR_UY": "Opaque dark teal/petrol enamel; if unavailable mix turquoise with navy and a minimal amount of black within one compatible range.",
+          "CO_MX": "Opaque dark teal/petrol enamel; if unavailable mix turquoise with navy and a minimal amount of black within one compatible range."
+        }
+      },
+      "technical_note": "Record tested mixing ratio."
+    },
+    {
+      "brazilian_reference": "Decorfix 150 – Azul Royal",
+      "required_behavior": "Strong clean medium-deep blue",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel cobalt/royal family; Vitrea 160 Lazuli",
+        "EUROPE": "Marabu Glas Dark Blue; Vitrea 160 Lazuli",
+        "AUSTRALIA": "Vitrea 160 Lazuli; FolkArt Enamel cobalt/royal family",
+        "LATAM": {
+          "CL_PE": "Opaque royal/cobalt glass enamel; FolkArt Enamel; for transparency Pébéo Vitrea 160 Lazuli.",
+          "AR_UY": "Opaque royal/cobalt glass enamel; FolkArt Enamel; for transparency Pébéo Vitrea 160 Lazuli.",
+          "CO_MX": "Opaque royal/cobalt glass enamel; FolkArt Enamel; for transparency Pébéo Vitrea 160 Lazuli."
+        }
+      },
+      "technical_note": "Choose a clean blue with limited green bias."
+    },
+    {
+      "brazilian_reference": "Decorfix 150 – Turquesa Claro",
+      "required_behavior": "Light cyan-turquoise",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel aqua/turquoise plus compatible white; Vitrea 160 Turquoise with Vitrea medium",
+        "EUROPE": "Marabu turquoise plus compatible white; Vitrea 160 Turquoise with Vitrea medium",
+        "AUSTRALIA": "Vitrea 160 Turquoise; FolkArt Enamel aqua/turquoise family",
+        "LATAM": {
+          "CL_PE": "Light opaque aqua/turquoise enamel; lighten with compatible white from same range; transparent option: Vitrea 160 Turquoise with Vitrea medium.",
+          "AR_UY": "Light opaque aqua/turquoise enamel; lighten with compatible white from same range; transparent option: Vitrea 160 Turquoise with Vitrea medium.",
+          "CO_MX": "Light opaque aqua/turquoise enamel; lighten with compatible white from same range; transparent option: Vitrea 160 Turquoise with Vitrea medium."
+        }
+      },
+      "technical_note": "For transparent lightening use the same range’s medium."
+    },
+    {
+      "brazilian_reference": "Acrilex Vitro 150 – Amarelo Ouro",
+      "required_behavior": "Transparent warm golden yellow",
+      "equivalents": {
+        "US_CA": "Pébéo Vitrea 160 Sun Yellow or Saffron",
+        "EUROPE": "Pébéo Vitrea 160 Sun Yellow/Saffron; Marabu Glas Yellow if curing suits project",
+        "AUSTRALIA": "Pébéo Vitrea 160 Sun Yellow/Saffron",
+        "LATAM": {
+          "CL_PE": "Pébéo Vitrea 160 Sun Yellow or Saffron, or compatible transparent golden-yellow glass paint.",
+          "AR_UY": "Pébéo Vitrea 160 Sun Yellow or Saffron, or compatible transparent golden-yellow glass paint.",
+          "CO_MX": "Pébéo Vitrea 160 Sun Yellow or Saffron, or compatible transparent golden-yellow glass paint."
+        }
+      },
+      "technical_note": "Compare cured swatches because heat can alter appearance."
+    },
+    {
+      "brazilian_reference": "Acrilex Vitro 150 – Verde Musgo",
+      "required_behavior": "Transparent muted olive/moss green",
+      "equivalents": {
+        "US_CA": "Vitrea 160 Oriental Green adjusted with Earth Brown or Ink Black",
+        "EUROPE": "Vitrea 160 Oriental Green plus Earth Brown; Marabu dark green adjusted toward olive",
+        "AUSTRALIA": "Vitrea 160 Oriental Green plus Earth Brown; transparent olive glass paint",
+        "LATAM": {
+          "CL_PE": "Pébéo Vitrea 160 Oriental Green with a small amount of Earth Brown/Ink Black, or transparent olive/moss glass paint.",
+          "AR_UY": "Pébéo Vitrea 160 Oriental Green with a small amount of Earth Brown/Ink Black, or transparent olive/moss glass paint.",
+          "CO_MX": "Pébéo Vitrea 160 Oriental Green with a small amount of Earth Brown/Ink Black, or transparent olive/moss glass paint."
+        }
+      },
+      "technical_note": "Add brown/black gradually and record ratio."
+    },
+    {
+      "brazilian_reference": "Decorfix 150 – Black Grape",
+      "required_behavior": "Opaque deep purple-black/aubergine",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel deep purple/eggplant; or opaque purple plus a little black",
+        "EUROPE": "Marabu Glas violet/purple plus a little black; or Vitrea 160 Violet plus Ink Black",
+        "AUSTRALIA": "FolkArt Enamel purple plus black; Vitrea 160 Violet plus Ink Black",
+        "LATAM": {
+          "CL_PE": "Opaque aubergine/deep-purple enamel; if unavailable mix purple with minimal black within same range.",
+          "AR_UY": "Opaque aubergine/deep-purple enamel; if unavailable mix purple with minimal black within same range.",
+          "CO_MX": "Opaque aubergine/deep-purple enamel; if unavailable mix purple with minimal black within same range."
+        }
+      },
+      "technical_note": "Add black gradually and record tested ratio."
+    },
+    {
+      "brazilian_reference": "Decorfix 150 – Marrom Ambar",
+      "required_behavior": "Opaque warm amber-brown",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel warm brown; Vitrea 160 Earth Brown",
+        "EUROPE": "Marabu Glas brown/amber; Vitrea 160 Earth Brown",
+        "AUSTRALIA": "Vitrea 160 Earth Brown; FolkArt Enamel warm brown",
+        "LATAM": {
+          "CL_PE": "Opaque amber/warm-brown glass enamel; transparent fallback Pébéo Vitrea 160 Earth Brown; add a little orange if needed.",
+          "AR_UY": "Opaque amber/warm-brown glass enamel; transparent fallback Pébéo Vitrea 160 Earth Brown; add a little orange if needed.",
+          "CO_MX": "Opaque amber/warm-brown glass enamel; transparent fallback Pébéo Vitrea 160 Earth Brown; add a little orange if needed."
+        }
+      },
+      "technical_note": "Choose a warm brown with orange bias."
+    },
+    {
+      "brazilian_reference": "Acrilex Vitro 150 – Branco",
+      "required_behavior": "Transparent/translucent white",
+      "equivalents": {
+        "US_CA": "Pébéo Vitrea 160 frosted/veil white; FolkArt Wicker White only if solid coverage acceptable",
+        "EUROPE": "Pébéo Vitrea 160 Veil White/Cloud Frosted; Marabu Glas white",
+        "AUSTRALIA": "Pébéo Vitrea 160 Veil White/Cloud Frosted",
+        "LATAM": {
+          "CL_PE": "Pébéo Vitrea 160 Veil White/Cloud Frosted for translucent effect; do not use opaque white when transparency is essential.",
+          "AR_UY": "Pébéo Vitrea 160 Veil White/Cloud Frosted for translucent effect; do not use opaque white when transparency is essential.",
+          "CO_MX": "Pébéo Vitrea 160 Veil White/Cloud Frosted for translucent effect; do not use opaque white when transparency is essential."
+        }
+      },
+      "technical_note": "Opaque whites cover more strongly; compare cured swatches."
+    },
+    {
+      "brazilian_reference": "Acrilex Vitro 150 – Verde Folha",
+      "required_behavior": "Transparent medium leaf green",
+      "equivalents": {
+        "US_CA": "Vitrea 160 Oriental Green lightened with a little Sun Yellow",
+        "EUROPE": "Vitrea 160 Oriental Green plus a little Sun Yellow; Marabu Glas green",
+        "AUSTRALIA": "Vitrea 160 Oriental Green plus a little Sun Yellow/Saffron",
+        "LATAM": {
+          "CL_PE": "Pébéo Vitrea 160 Oriental Green lightened with a little Sun Yellow, or compatible transparent leaf green.",
+          "AR_UY": "Pébéo Vitrea 160 Oriental Green lightened with a little Sun Yellow, or compatible transparent leaf green.",
+          "CO_MX": "Pébéo Vitrea 160 Oriental Green lightened with a little Sun Yellow, or compatible transparent leaf green."
+        }
+      },
+      "technical_note": "Lighter/fresher than Verde Musgo; record mixing ratio."
+    },
+    {
+      "brazilian_reference": "Talento – Branco perolizado",
+      "required_behavior": "Pearlescent white with soft sheen",
+      "equivalents": {
+        "US_CA": "Pearlescent white enamel labelled for glass; FolkArt Enamel pearl family",
+        "EUROPE": "Pearl-effect white glass/ceramic paint from Marabu or Pébéo",
+        "AUSTRALIA": "Pearlescent white enamel labelled for glass",
+        "LATAM": {
+          "CL_PE": "Pearlescent white glass/ceramic paint or compatible white plus pearl medium from same range.",
+          "AR_UY": "Pearlescent white glass/ceramic paint or compatible white plus pearl medium from same range.",
+          "CO_MX": "Pearlescent white glass/ceramic paint or compatible white plus pearl medium from same range."
+        }
+      },
+      "technical_note": "Verify glass suitability and curing method."
+    },
+    {
+      "brazilian_reference": "Talento – Vermelho cintilante",
+      "required_behavior": "Sparkling/glitter red",
+      "equivalents": {
+        "US_CA": "Glitter red enamel for glass; or FolkArt Enamel red plus compatible fine glitter medium",
+        "EUROPE": "Glitter red glass/ceramic paint; or Marabu Glas red plus compatible fine glitter",
+        "AUSTRALIA": "Glitter red enamel for glass; or red enamel plus compatible fine glitter",
+        "LATAM": {
+          "CL_PE": "Glitter red enamel for glass, or compatible red plus fine glitter medium from the same system.",
+          "AR_UY": "Glitter red enamel for glass, or compatible red plus fine glitter medium from the same system.",
+          "CO_MX": "Glitter red enamel for glass, or compatible red plus fine glitter medium from the same system."
+        }
+      },
+      "technical_note": "Test adhesion after curing."
+    },
+    {
+      "brazilian_reference": "Talento – Verde cintilante",
+      "required_behavior": "Sparkling/glitter green",
+      "equivalents": {
+        "US_CA": "Glitter green enamel for glass; or FolkArt Enamel green plus compatible fine glitter medium",
+        "EUROPE": "Glitter green glass/ceramic paint; or Marabu Glas green plus compatible fine glitter",
+        "AUSTRALIA": "Glitter green enamel for glass; or green enamel plus compatible fine glitter",
+        "LATAM": {
+          "CL_PE": "Glitter green enamel for glass, or compatible dark green plus fine glitter medium.",
+          "AR_UY": "Glitter green enamel for glass, or compatible dark green plus fine glitter medium.",
+          "CO_MX": "Glitter green enamel for glass, or compatible dark green plus fine glitter medium."
+        }
+      },
+      "technical_note": "Choose a deep festive green and test after curing."
+    },
+    {
+      "brazilian_reference": "Talento – Ouro",
+      "required_behavior": "Metallic gold",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel metallic gold or equivalent metallic glass enamel",
+        "EUROPE": "Marabu Glas metallic gold; Pébéo gold glass/ceramic paint",
+        "AUSTRALIA": "Metallic gold enamel labelled for glass",
+        "LATAM": {
+          "CL_PE": "Metallic gold enamel labelled for glass/ceramics, such as FolkArt Enamel Metallic or Marabu metallic, or local equivalent.",
+          "AR_UY": "Metallic gold enamel labelled for glass/ceramics, such as FolkArt Enamel Metallic or Marabu metallic, or local equivalent.",
+          "CO_MX": "Metallic gold enamel labelled for glass/ceramics, such as FolkArt Enamel Metallic or Marabu metallic, or local equivalent."
+        }
+      },
+      "technical_note": "Do not substitute yellow; metallic pigment is required."
+    },
+    {
+      "brazilian_reference": "Silvia Dotti ou Talento – Branca",
+      "required_behavior": "Opaque white",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel Wicker White",
+        "EUROPE": "Marabu opaque white labelled for glass",
+        "AUSTRALIA": "FolkArt Enamel Wicker White",
+        "LATAM": {
+          "CL_PE": "Opaque white glass enamel such as FolkArt Enamel Wicker White, Marabu opaque white or local equivalent.",
+          "AR_UY": "Opaque white glass enamel such as FolkArt Enamel Wicker White, Marabu opaque white or local equivalent.",
+          "CO_MX": "Opaque white glass enamel such as FolkArt Enamel Wicker White, Marabu opaque white or local equivalent."
+        }
+      },
+      "technical_note": "Opaque white is essential for highlights and mixing."
+    },
+    {
+      "brazilian_reference": "Silvia Dotti ou Talento – Preta",
+      "required_behavior": "Opaque black",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel Licorice",
+        "EUROPE": "Marabu Glas Black; Pébéo Vitrea 160 Ink Black (transparent system)",
+        "AUSTRALIA": "FolkArt Enamel Licorice; Pébéo Vitrea 160 Ink Black",
+        "LATAM": {
+          "CL_PE": "Opaque black glass enamel such as FolkArt Enamel Licorice or Marabu opaque black; note that Vitrea 160 Ink Black is transparent.",
+          "AR_UY": "Opaque black glass enamel such as FolkArt Enamel Licorice or Marabu opaque black; note that Vitrea 160 Ink Black is transparent.",
+          "CO_MX": "Opaque black glass enamel such as FolkArt Enamel Licorice or Marabu opaque black; note that Vitrea 160 Ink Black is transparent."
+        }
+      },
+      "technical_note": "Use for details and gradual darkening."
+    },
+    {
+      "brazilian_reference": "Silvia Dotti ou Talento – Laranja",
+      "required_behavior": "Opaque warm orange",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel orange family",
+        "EUROPE": "Marabu Glas Orange",
+        "AUSTRALIA": "FolkArt Enamel orange family",
+        "LATAM": {
+          "CL_PE": "Warm opaque orange glass/ceramic enamel from FolkArt Enamel, Marabu or compatible local range.",
+          "AR_UY": "Warm opaque orange glass/ceramic enamel from FolkArt Enamel, Marabu or compatible local range.",
+          "CO_MX": "Warm opaque orange glass/ceramic enamel from FolkArt Enamel, Marabu or compatible local range."
+        }
+      },
+      "technical_note": "Verify colour after curing."
+    },
+    {
+      "brazilian_reference": "Silvia Dotti ou Talento – Caramelo",
+      "required_behavior": "Opaque caramel/light golden brown",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel tan/caramel; or opaque orange + brown + a little white",
+        "EUROPE": "Marabu Glas light brown/ochre; or orange + brown + a little white",
+        "AUSTRALIA": "FolkArt Enamel tan; or orange + brown + a little white",
+        "LATAM": {
+          "CL_PE": "Opaque caramel/light golden-brown enamel; if unavailable mix compatible opaque orange + brown + a little white within same range.",
+          "AR_UY": "Opaque caramel/light golden-brown enamel; if unavailable mix compatible opaque orange + brown + a little white within same range.",
+          "CO_MX": "Opaque caramel/light golden-brown enamel; if unavailable mix compatible opaque orange + brown + a little white within same range."
+        }
+      },
+      "technical_note": "Record mixture ratio."
+    },
+    {
+      "brazilian_reference": "Silvia Dotti – Rosa claro",
+      "required_behavior": "Opaque light blush pink",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel light pink/blush; or Wicker White tinted with magenta/pink",
+        "EUROPE": "Marabu glass/porcelain light pink; or opaque white tinted with compatible magenta/pink",
+        "AUSTRALIA": "FolkArt Enamel light pink; or compatible opaque white tinted with pink",
+        "LATAM": {
+          "CL_PE": "Opaque light pink/blush glass enamel; alternatively gradually tint compatible opaque white with pink/magenta.",
+          "AR_UY": "Opaque light pink/blush glass enamel; alternatively gradually tint compatible opaque white with pink/magenta.",
+          "CO_MX": "Opaque light pink/blush glass enamel; alternatively gradually tint compatible opaque white with pink/magenta."
+        }
+      },
+      "technical_note": "Keep mixture pale and opaque; record ratio."
+    },
+    {
+      "brazilian_reference": "Silvia Dotti – Pink",
+      "required_behavior": "Opaque vivid pink",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel hot pink/magenta family",
+        "EUROPE": "Marabu glass/porcelain pink or magenta family",
+        "AUSTRALIA": "FolkArt Enamel hot pink/magenta family",
+        "LATAM": {
+          "CL_PE": "Opaque vivid pink/magenta glass/ceramic enamel from FolkArt Enamel, Marabu or compatible local range.",
+          "AR_UY": "Opaque vivid pink/magenta glass/ceramic enamel from FolkArt Enamel, Marabu or compatible local range.",
+          "CO_MX": "Opaque vivid pink/magenta glass/ceramic enamel from FolkArt Enamel, Marabu or compatible local range."
+        }
+      },
+      "technical_note": "Compare cured colour before use."
+    },
+    {
+      "brazilian_reference": "Silvia Dotti – Azul marinheiro",
+      "required_behavior": "Opaque deep navy blue",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel navy/deep blue; or cobalt darkened with a little black",
+        "EUROPE": "Marabu Glas Dark Blue; or opaque blue darkened with compatible black",
+        "AUSTRALIA": "FolkArt Enamel navy/deep blue; or opaque blue plus a little black",
+        "LATAM": {
+          "CL_PE": "Opaque navy glass enamel; or darken compatible cobalt/royal blue with minimal black.",
+          "AR_UY": "Opaque navy glass enamel; or darken compatible cobalt/royal blue with minimal black.",
+          "CO_MX": "Opaque navy glass enamel; or darken compatible cobalt/royal blue with minimal black."
+        }
+      },
+      "technical_note": "Avoid excessive black; record ratio."
+    },
+    {
+      "brazilian_reference": "Silvia Dotti – Branco",
+      "required_behavior": "Opaque white",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel Wicker White",
+        "EUROPE": "Marabu opaque white labelled for glass/porcelain",
+        "AUSTRALIA": "FolkArt Enamel Wicker White",
+        "LATAM": {
+          "CL_PE": "Opaque white glass enamel such as FolkArt Enamel Wicker White, Marabu opaque white or local equivalent.",
+          "AR_UY": "Opaque white glass enamel such as FolkArt Enamel Wicker White, Marabu opaque white or local equivalent.",
+          "CO_MX": "Opaque white glass enamel such as FolkArt Enamel Wicker White, Marabu opaque white or local equivalent."
+        }
+      },
+      "technical_note": "Do not replace with transparent white."
+    },
+    {
+      "brazilian_reference": "Silvia Dotti – Verde militar",
+      "required_behavior": "Opaque muted military/olive green",
+      "equivalents": {
+        "US_CA": "FolkArt Enamel olive green; or green + warm brown + small black",
+        "EUROPE": "Marabu olive/dark green adjusted with compatible brown; or opaque green mixed toward olive",
+        "AUSTRALIA": "FolkArt Enamel olive green; or opaque green adjusted with brown and black",
+        "LATAM": {
+          "CL_PE": "Opaque military/olive green enamel; or compatible green adjusted with warm brown and a small amount of black.",
+          "AR_UY": "Opaque military/olive green enamel; or compatible green adjusted with warm brown and a small amount of black.",
+          "CO_MX": "Opaque military/olive green enamel; or compatible green adjusted with warm brown and a small amount of black."
+        }
+      },
+      "technical_note": "Aim for muted yellow-olive; add brown/black gradually."
+    }
+  ],
+  "supporting_materials": [
+    {
+      "brazilian_reference": "Recipiente com água",
+      "international_description": "Stable rinse container with a wide base",
+      "important_note": "Use only with water-based paints."
+    },
+    {
+      "brazilian_reference": "Papel toalha",
+      "international_description": "Low-lint white paper towel or lint-free wipe",
+      "important_note": "Avoid paper that sheds fibres."
+    },
+    {
+      "brazilian_reference": "Álcool etílico líquido sem cheiro",
+      "international_description": "Unscented ethanol or isopropyl alcohol sold for surface cleaning",
+      "important_note": "Use with ventilation and away from heat or flame."
+    },
+    {
+      "brazilian_reference": "Peças de vidro e/ou cristal da sua escolha. Pode começar a treinar em potes de vidro de palmito, azeitona, etc.",
+      "international_description": "Glass or crystal compatible with selected curing method; recycled glass jars for practice",
+      "important_note": "Do not oven-cure unknown, cracked, tempered or thermally sensitive glass."
+    },
+    {
+      "brazilian_reference": "Boleador",
+      "international_description": "Ball stylus, embossing stylus or nail-art dotting tool",
+      "important_note": "Multiple ball diameters help create flower centres and decorative dots."
+    },
+    {
+      "brazilian_reference": "Prato, azulejo ou porcelanato para apoiar as tintas.",
+      "international_description": "White glazed ceramic plate, porcelain tile or smooth glass palette",
+      "important_note": "A white surface helps assess colour and transparency."
+    },
+    {
+      "brazilian_reference": "Esponja nova de lavar louça",
+      "international_description": "New clean kitchen sponge",
+      "important_note": "Use a new sponge free of detergent or grease residue."
+    },
+    {
+      "brazilian_reference": "Tesoura",
+      "international_description": "Small craft scissors",
+      "important_note": "Keep a pair exclusively for craft use."
+    },
+    {
+      "brazilian_reference": "Palito de unha",
+      "international_description": "Manicure/orange-wood stick",
+      "important_note": "Use gently to avoid scratching glass."
+    },
+    {
+      "brazilian_reference": "Durex",
+      "international_description": "Clear adhesive/cellophane tape",
+      "important_note": "Test first to ensure it leaves no residue."
+    },
+    {
+      "brazilian_reference": "Folhas de acetato para praticar as pinceladas e flores",
+      "international_description": "Clear acetate sheets, transparency film or reusable clear plastic practice sheets",
+      "important_note": "Use a smooth clean sheet compatible with the selected paint; test adhesion/release first."
+    },
+    {
+      "brazilian_reference": "Impressora para imprimir a apostila do curso",
+      "international_description": "Home/office printer or local print service for the course workbook",
+      "important_note": "Optional; use digital workbook if printing is unnecessary."
+    }
+  ],
+  "testing_protocol": [
+    "Clean a recycled glass jar using a cleaner permitted by the selected paint instructions.",
+    "Test every colour and brush shape required by the lesson.",
+    "Assess flow, opacity, transparency, edge control and visible brush marks.",
+    "Dry and cure strictly according to the selected manufacturer's current instructions.",
+    "Compare the cured swatch in daylight and indoor light and record any mixing ratios.",
+    "Proceed to the final piece only after adhesion, finish and handling are satisfactory."
+  ],
+  "response_guidance": {
+    "when_user_gives_country": "Use the most specific region available. For Chile, Peru, Argentina, Uruguay, Colombia or Mexico prefer LATAM recommendations over general international ones.",
+    "when_exact_product_unavailable": "Recommend the fallback technical specification, not an invented brand-equivalent.",
+    "safety": "Never invent curing temperature/time. Tell the user to follow the current manufacturer label for the exact purchased product and verify glass suitability.",
+    "language": "Answer in the user language while preserving Brazilian course product names in Portuguese for cross-reference."
+  }
+}
